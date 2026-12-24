@@ -5,7 +5,6 @@ import type { Tool } from "../src/shared/content.ts";
 export function renderToolHeader(copy: IndexPageCopy, backLabel: string, headingId: string): string {
   return `<header class="page-intro tools-intro">
     <a class="tools-back" href="/tools/"><span aria-hidden="true">&larr;</span> ${escapeHtml(backLabel)}</a>
-    <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
     <h1 id="${escapeHtml(headingId)}">${escapeHtml(copy.heading)}</h1>
     <p>${escapeHtml(copy.introduction)}</p>
   </header>`;
@@ -13,7 +12,6 @@ export function renderToolHeader(copy: IndexPageCopy, backLabel: string, heading
 
 export function renderTools(copy: ToolsPageCopy, tools: Tool[]): string {
   return `<header class="page-intro tools-intro">
-    <p class="eyebrow">${escapeHtml(copy.eyebrow)}</p>
     <h1>${escapeHtml(copy.heading)}</h1>
     <p>${escapeHtml(copy.introduction)}</p>
   </header>

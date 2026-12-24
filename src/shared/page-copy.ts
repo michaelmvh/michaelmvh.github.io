@@ -15,7 +15,6 @@ export interface HomePageCopy extends PageCopy {
 }
 
 export interface IndexPageCopy extends PageCopy {
-  eyebrow: string;
   heading: string;
   introduction: string;
 }
@@ -23,7 +22,6 @@ export interface IndexPageCopy extends PageCopy {
 export interface ProjectPageCopy extends IndexPageCopy {
   filterLabel: string;
   allLabel: string;
-  detailLabel: string;
   backLabel: string;
   screenshotsLabel: string;
 }
@@ -48,13 +46,11 @@ export interface SharedCopy {
 }
 
 export interface BakingPageCopy extends IndexPageCopy {
-  detailEyebrow: string;
   backLabel: string;
   recipeLabel: string;
 }
 
 export interface CvPageCopy extends PageCopy {
-  eyebrow: string;
   heading: string;
   fallbackText: string;
   linkLabel: string;
@@ -120,7 +116,6 @@ export interface QrCodePageCopy extends IndexPageCopy {
 }
 
 export interface NotFoundPageCopy extends PageCopy {
-  eyebrow: string;
   heading: string;
   message: string;
   linkLabel: string;

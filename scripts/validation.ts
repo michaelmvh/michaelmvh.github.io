@@ -102,7 +102,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     publications: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: false,
       doiLabel: true,
@@ -114,10 +113,8 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     projects: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
-      detailLabel: true,
       backLabel: true,
       screenshotsLabel: true,
       filterLabel: true,
@@ -126,24 +123,20 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     baking: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: false,
-      detailEyebrow: true,
       backLabel: true,
       recipeLabel: true,
     },
     other: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: false,
     },
     cv: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       fallbackText: true,
       linkLabel: true,
@@ -151,7 +144,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     notFound: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       message: true,
       linkLabel: true,
@@ -167,7 +159,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     tools: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       backLabel: true,
@@ -176,7 +167,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     jsonFormatter: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       originalLabel: true,
@@ -187,7 +177,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     textDiff: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       originalLabel: true,
@@ -198,7 +187,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     urlInspector: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       inputLabel: true,
@@ -237,7 +225,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     textUtilities: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       inputLabel: true,
@@ -282,7 +269,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
       recoveryRestoreErrorMessage: true,
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       instructions: true,
@@ -303,7 +289,6 @@ export function validateSiteData(value: unknown): asserts value is SiteData {
     qrCode: {
       title: true,
       description: true,
-      eyebrow: true,
       heading: true,
       introduction: true,
       inputLabel: true,

@@ -20,19 +20,17 @@ export function createPortfolioRenderer(pageCopy: PageCopyMap, news: readonly Ne
 
   function renderCv(cvUrl: string): string {
     const copy = pageCopy.cv;
-    return `<section class="prose narrow"><p class="eyebrow">${escapeHtml(copy.eyebrow)}</p><h1>${escapeHtml(copy.heading)}</h1><p>${escapeHtml(copy.fallbackText)} <a href="${escapeHtml(cvUrl)}">${escapeHtml(copy.linkLabel)}</a>.</p></section>`;
+    return `<section class="prose narrow"><h1>${escapeHtml(copy.heading)}</h1><p>${escapeHtml(copy.fallbackText)} <a href="${escapeHtml(cvUrl)}">${escapeHtml(copy.linkLabel)}</a>.</p></section>`;
   }
 
   function renderNotFound(): string {
     const copy = pageCopy.notFound;
-    return `<section class="prose narrow error-page"><p class="eyebrow">${escapeHtml(copy.eyebrow)}</p><h1>${escapeHtml(copy.heading)}</h1><p>${escapeHtml(copy.message)}</p><a class="button" href="/">${escapeHtml(copy.linkLabel)}</a></section>`;
+    return `<section class="prose narrow error-page"><h1>${escapeHtml(copy.heading)}</h1><p>${escapeHtml(copy.message)}</p><a class="button" href="/">${escapeHtml(copy.linkLabel)}</a></section>`;
   }
 
   function renderProjects(entries: Project[]): string {
     const filters = ["all", ...new Set(entries.map((entry) => entry.category))];
-    return `<header class="page-intro"><p class="eyebrow">${escapeHtml(
-      pageCopy.projects.eyebrow,
-    )}</p><h1>${escapeHtml(pageCopy.projects.heading)}</h1>${renderOptionalIntroduction(
+    return `<header class="page-intro"><h1>${escapeHtml(pageCopy.projects.heading)}</h1>${renderOptionalIntroduction(
       pageCopy.projects.introduction,
     )}</header>
   <div class="filters" role="group" aria-label="${escapeHtml(pageCopy.projects.filterLabel)}">${filters
@@ -97,17 +95,13 @@ export function createPortfolioRenderer(pageCopy: PageCopyMap, news: readonly Ne
       .join("");
     return `<article class="detail"><a class="back-link" href="/projects/">← ${escapeHtml(
       pageCopy.projects.backLabel,
-    )}</a><header class="detail-header"><div><p class="eyebrow">${escapeHtml(
-      pageCopy.projects.detailLabel,
-    )} · ${escapeHtml(project.category)}</p><h1>${escapeHtml(project.title)}</h1><p class="lede">${escapeHtml(
+    )}</a><header class="detail-header"><div><h1>${escapeHtml(project.title)}</h1><p class="lede">${escapeHtml(
       project.summary,
     )}</p><div class="detail-links">${links}</div></div>${hero}</header><div class="prose">${body}</div>${gallery}</article>`;
   }
 
   function renderPublications(entries: Publication[]): string {
-    return `<header class="page-intro"><p class="eyebrow">${escapeHtml(
-      pageCopy.publications.eyebrow,
-    )}</p><h1>${escapeHtml(pageCopy.publications.heading)}</h1>${renderOptionalIntroduction(
+    return `<header class="page-intro"><h1>${escapeHtml(pageCopy.publications.heading)}</h1>${renderOptionalIntroduction(
       pageCopy.publications.introduction,
     )}</header><section class="publication-list">${entries
       .map(
@@ -130,9 +124,7 @@ export function createPortfolioRenderer(pageCopy: PageCopyMap, news: readonly Ne
   }
 
   function renderBaking(entries: Array<Bake & ImageWithDimensions>): string {
-    return `<header class="page-intro playful"><p class="eyebrow">${escapeHtml(
-      pageCopy.baking.eyebrow,
-    )}</p><h1>${escapeHtml(pageCopy.baking.heading)}</h1>${renderOptionalIntroduction(
+    return `<header class="page-intro playful"><h1>${escapeHtml(pageCopy.baking.heading)}</h1>${renderOptionalIntroduction(
       pageCopy.baking.introduction,
     )}</header><section class="card-grid bake-grid">${entries
       .map(
@@ -147,9 +139,7 @@ export function createPortfolioRenderer(pageCopy: PageCopyMap, news: readonly Ne
   }
 
   function renderOther(sections: PreparedOtherSection[]): string {
-    return `<div class="other-page"><header class="page-intro"><p class="eyebrow">${escapeHtml(
-      pageCopy.other.eyebrow,
-    )}</p><h1>${escapeHtml(pageCopy.other.heading)}</h1>${renderOptionalIntroduction(
+    return `<div class="other-page"><header class="page-intro"><h1>${escapeHtml(pageCopy.other.heading)}</h1>${renderOptionalIntroduction(
       pageCopy.other.introduction,
     )}</header>${sections
       .map(
@@ -217,9 +207,7 @@ export function createPortfolioRenderer(pageCopy: PageCopyMap, news: readonly Ne
   function renderBakeDetail(item: Bake & ImageWithDimensions): string {
     return `<article class="detail bake-detail"><a class="back-link" href="/baking/">← ${escapeHtml(
       pageCopy.baking.backLabel,
-    )}</a><header class="detail-header"><div><p class="eyebrow">${escapeHtml(
-      pageCopy.baking.detailEyebrow,
-    )}</p><h1>${escapeHtml(item.title)}</h1><p class="lede">${escapeHtml(item.description)}</p>${
+    )}</a><header class="detail-header"><div><h1>${escapeHtml(item.title)}</h1><p class="lede">${escapeHtml(item.description)}</p>${
       item.recipeUrl
         ? `<a class="text-link" href="${escapeHtml(
             item.recipeUrl,

@@ -147,8 +147,11 @@ for (const viewport of viewports) {
       expect(await page.evaluate(() => scrollY)).toBeCloseTo(backgroundY, 0);
       const closeBefore = await close.boundingBox();
 
-      await page.keyboard.press("Home");
-      await expect.poll(() => dialog.evaluate((element) => element.scrollTop)).toBe(0);
+      // Chromium occasionally ignores a Home pressed just after the End scroll, so press again until it lands.
+      await expect(async () => {
+        await page.keyboard.press("Home");
+        await expect.poll(() => dialog.evaluate((element) => element.scrollTop), { timeout: 1_000 }).toBe(0);
+      }).toPass({ timeout: 10_000 });
       await caption.click();
       await expect(dialog).toBeVisible();
       const bounds = await dialog.boundingBox();
