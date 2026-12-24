@@ -28,7 +28,7 @@ export function renderMermaid(copy: MermaidPageCopy, backLabel: string): string 
     <div class="mermaid-workspace">
       <div class="mermaid-toolbar">
         <p id="mermaid-status" role="status" aria-live="polite" aria-atomic="true">${escapeHtml(copy.noScriptMessage)}</p>
-        <button class="button" id="mermaid-fullscreen" type="button" disabled hidden>${escapeHtml(copy.fullscreenLabel)}</button>
+        <button class="button button-quiet" id="mermaid-fullscreen" type="button" disabled hidden>${escapeHtml(copy.fullscreenLabel)}</button>
       </div>
       <div class="mermaid-recovery"
         data-off-message="${escapeHtml(copy.recoveryOffMessage)}"
@@ -40,7 +40,7 @@ export function renderMermaid(copy: MermaidPageCopy, backLabel: string): string 
         data-restore-error-message="${escapeHtml(copy.recoveryRestoreErrorMessage)}">
         <label><input id="mermaid-recovery-enabled" type="checkbox" disabled> ${escapeHtml(copy.recoveryLabel)}</label>
         <button id="mermaid-restore" class="button" type="button" disabled hidden>${escapeHtml(copy.restoreLabel)}</button>
-        <button id="mermaid-forget" class="button" type="button" disabled hidden>${escapeHtml(copy.forgetLabel)}</button>
+        <button id="mermaid-forget" class="button button-quiet" type="button" disabled hidden>${escapeHtml(copy.forgetLabel)}</button>
         <p id="mermaid-recovery-status" role="status" aria-live="polite" aria-atomic="true">${escapeHtml(copy.recoveryOffMessage)}</p>
       </div>
       <iframe id="mermaid-editor" title="${escapeHtml(copy.editorLabel)}"

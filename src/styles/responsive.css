@@ -125,10 +125,6 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .bake-card:nth-child(3n + 2) {
-    transform: none;
-  }
-
   .other-gallery {
     column-count: 2;
   }

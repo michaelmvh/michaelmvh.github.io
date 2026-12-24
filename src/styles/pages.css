@@ -48,14 +48,22 @@
   color: var(--white);
   font-weight: 600;
   text-decoration: none;
-  transition:
-    background 180ms ease,
-    transform 180ms ease;
 }
 
 .button:hover {
   background: var(--moss);
-  transform: translateY(-2px);
+}
+
+/* Secondary actions such as Clear sit beside one filled primary action. */
+.button-quiet,
+.button-quiet:hover {
+  border-color: var(--ink-soft);
+  background: transparent;
+  color: var(--ink);
+}
+
+.button-quiet:hover {
+  border-color: var(--ink);
 }
 
 .text-link {
@@ -75,11 +83,12 @@
   height: auto;
   aspect-ratio: 1;
   border-radius: 0;
-  filter: saturate(0.96) contrast(1.02);
   object-position: 50% 22%;
 }
 
+/* Only the alternate themes draw a frame around the portrait. */
 .portrait-accent {
+  display: none;
   position: absolute;
   inset: -0.8rem 0.8rem 0.8rem -0.8rem;
   border: 1px solid var(--coral);
@@ -233,6 +242,8 @@
 .card-grid {
   display: grid;
   gap: var(--space-l) var(--space-m);
+  /* Cards keep their own height instead of stretching to the tallest image in the row. */
+  align-items: start;
   padding-bottom: var(--space-xl);
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -257,11 +268,6 @@
 .card-image img {
   width: 100%;
   height: auto;
-  transition: transform 300ms ease;
-}
-
-.card-image:hover img {
-  transform: scale(1.025);
 }
 
 .card-body {
@@ -296,10 +302,6 @@
 
 .bake-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
-}
-
-.bake-card:nth-child(3n + 2) {
-  transform: translateY(var(--space-m));
 }
 
 .other-page {
@@ -346,14 +348,6 @@
 .other-gallery-item img {
   width: 100%;
   height: auto;
-  transition:
-    filter 180ms ease,
-    transform 180ms ease;
-}
-
-.other-gallery-item:hover img {
-  filter: saturate(1.05);
-  transform: scale(1.015);
 }
 
 .publication-list {

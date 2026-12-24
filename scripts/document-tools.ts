@@ -28,10 +28,10 @@ export function renderDocumentTool(
 ${
   mode === "json"
     ? `<button class="button" id="document-format" type="button">${escapeHtml(copy.formatLabel)}</button>
-        <button class="button" id="document-minify" type="button">${escapeHtml(copy.minifyLabel)}</button>`
+        <button class="button button-quiet" id="document-minify" type="button">${escapeHtml(copy.minifyLabel)}</button>`
     : ""
 }
-        <button class="button" id="document-clear" type="button">${escapeHtml(copy.clearLabel)}</button>
+        <button class="button button-quiet" id="document-clear" type="button">${escapeHtml(copy.clearLabel)}</button>
       </div>
     </fieldset>
     <p id="document-status" role="status" aria-live="polite" aria-atomic="true">${escapeHtml(copy.noScriptMessage)}</p>
@@ -43,7 +43,7 @@ ${
       <textarea id="document-output" rows="12" readonly spellcheck="false"></textarea>
       <div class="document-actions">
         <button class="button" id="document-copy-button" type="button">${escapeHtml(copy.copyLabel)}</button>
-        <a class="button" id="document-download">${escapeHtml(copy.downloadLabel)}</a>
+        <a class="button button-quiet" id="document-download">${escapeHtml(copy.downloadLabel)}</a>
       </div>
     </section>`
     : ""

@@ -66,6 +66,7 @@ html[data-site-theme="blueprint"] .detail-header img {
 }
 
 html[data-site-theme="blueprint"] .portrait-accent {
+  display: block;
   border-width: 2px;
 }
 

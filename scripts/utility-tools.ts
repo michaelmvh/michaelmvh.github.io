@@ -22,7 +22,7 @@ function renderUtility(
       </div>
       ${content.trim()}
       <div class="document-actions">
-        <button class="button" type="button" id="utility-clear">${escapeHtml(page.clearLabel)}</button>
+        <button class="button button-quiet" type="button" id="utility-clear">${escapeHtml(page.clearLabel)}</button>
       </div>
     </fieldset>
     <p id="utility-status" role="status" aria-live="polite" aria-atomic="true">${escapeHtml(page.noScriptMessage)}</p>
@@ -33,7 +33,7 @@ ${mode === "text" ? '      <p class="document-hint" id="text-output-count"></p>'
     </div>
     <div class="document-actions">
       <button class="button" id="utility-copy" type="button" disabled>${escapeHtml(page.copyLabel)}</button>
-      <a class="button" id="utility-download" hidden>${escapeHtml(page.downloadLabel)}</a>
+      <a class="button button-quiet" id="utility-download" hidden>${escapeHtml(page.downloadLabel)}</a>
     </div>
     <p id="utility-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
   </section>`;
@@ -63,8 +63,8 @@ export function renderUrlInspector(page: IndexPageCopy & UrlInspectorCopy, backL
       <p class="document-hint">${escapeHtml(page.parametersHint)}</p>
       <ol id="url-parameters" class="url-parameters"></ol>
       <div class="document-actions">
-        <button class="button" type="button" id="url-add">${escapeHtml(page.addLabel)}</button>
-        <button class="button" type="button" id="url-select-tracking">${escapeHtml(page.selectTrackingLabel)}</button>
+        <button class="button button-quiet" type="button" id="url-add">${escapeHtml(page.addLabel)}</button>
+        <button class="button button-quiet" type="button" id="url-select-tracking">${escapeHtml(page.selectTrackingLabel)}</button>
         <button class="button" type="button" id="url-remove" disabled>${escapeHtml(page.removeSelectedLabel)}</button>
       </div>
     </section>`,
