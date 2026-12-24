@@ -1,9 +1,8 @@
 # Homepage theme catalog
 
-The public site uses Museum styling by default and supports persistent alternate themes over the same content.
-The retained Biotech Blueprint reference preview under `/style-options/` remains private with
-`noindex, nofollow` metadata. The obsolete standalone Sci-Fi preview has been removed; its live site-wide
-theme remains supported.
+The public site uses a plain default theme and supports persistent alternate themes over the same content. The
+retained Biotech Blueprint reference preview under `/style-options/` remains private with `noindex, nofollow`
+metadata. The obsolete standalone Sci-Fi preview has been removed; its live site-wide theme remains supported.
 
 ## Retained alternatives
 
@@ -12,7 +11,7 @@ theme remains supported.
 
 ## Theme behavior
 
-- Museum remains the default presentation.
+- The plain theme remains the default presentation.
 - Biotech Blueprint remains implemented and tested but has no live activation control.
 - The **science fiction** control in the personal note activates Sci-Fi.
 - The selected theme persists across pages and sessions.

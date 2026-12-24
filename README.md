@@ -142,11 +142,12 @@ to `src/data/site.json`, and then add only the homepage links that fit the finis
 Projects are published in the main navigation and sitemap. The project index is generated from
 `src/data/projects.json`, while each detail page combines that metadata with its matching HTML fragment.
 
-The public site uses Museum styling by default. An inline homepage control activates a persistent Sci-Fi theme
-over the same content, with a visible return-to-default control. Its obsolete standalone preview has been
-removed. The Biotech Blueprint implementation is retained but has no live activation control; its more
-elaborate reference page under `/style-options/` remains available for private review with
-`noindex, nofollow`. Implementation details are documented in `src/content/style-options/README.md`.
+The public site uses a plain default theme (white page, system sans-serif type, one blue accent). An inline
+homepage control activates a persistent Sci-Fi theme over the same content, with a visible return-to-default
+control. Its obsolete standalone preview has been removed. The Biotech Blueprint implementation is retained
+but has no live activation control; its more elaborate reference page under `/style-options/` remains
+available for private review with `noindex, nofollow`. Implementation details are documented in
+`src/content/style-options/README.md`.
 
 All required JSON fields are checked by `npm run validate`. Text from JSON is escaped during rendering;
 trusted authored markup belongs in an HTML fragment.

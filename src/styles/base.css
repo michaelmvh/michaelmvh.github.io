@@ -11,10 +11,10 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  background: var(--paper);
+  background: var(--page);
   font-family: var(--sans);
   font-size: var(--step-0);
-  line-height: 1.65;
+  line-height: 1.6;
 }
 
 body::before {
@@ -32,14 +32,13 @@ img {
 }
 
 a {
-  color: inherit;
-  text-decoration-color: var(--coral);
-  text-decoration-thickness: 0.1em;
+  color: var(--accent-strong);
+  text-decoration-thickness: 0.06em;
   text-underline-offset: 0.18em;
 }
 
 a:hover {
-  text-decoration-color: var(--moss);
+  color: var(--accent);
 }
 
 button,
@@ -48,8 +47,8 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--coral);
-  outline-offset: 4px;
+  outline: 2px solid var(--accent-rule);
+  outline-offset: 3px;
 }
 
 h1,
@@ -61,10 +60,9 @@ p {
 
 h1,
 h2 {
-  font-family: var(--serif);
-  font-weight: 500;
-  line-height: 0.98;
-  letter-spacing: -0.035em;
+  font-weight: 650;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
   overflow-wrap: break-word;
 }
 
@@ -73,7 +71,7 @@ h1 {
 }
 
 h2 {
-  font-size: var(--step-3);
+  font-size: var(--step-2);
 }
 
 h3 {
@@ -99,7 +97,7 @@ h3 {
   left: 0.75rem;
   padding: 0.75rem 1rem;
   background: var(--ink);
-  color: var(--white);
+  color: var(--surface);
   /* Off-screen fixed content can bleed into iOS Safari's translucent status bar. */
   clip-path: inset(50%);
 }
@@ -117,35 +115,28 @@ main {
 
 .site-header {
   display: flex;
-  min-height: 6.5rem;
+  min-height: 4.5rem;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
 }
 
 .wordmark {
-  display: flex;
-  flex-direction: column;
-  font-family: var(--serif);
-  font-size: 1.26rem;
-  font-weight: 600;
-  line-height: 0.85;
+  color: var(--ink);
+  font-weight: 650;
   text-decoration: none;
-}
-
-.wordmark span:last-child {
-  margin-left: 1rem;
 }
 
 .site-nav {
   display: flex;
   align-items: center;
-  gap: clamp(0.9rem, 2vw, 2rem);
+  gap: clamp(0.9rem, 2vw, 1.75rem);
   font-size: var(--step--1);
 }
 
 .site-nav a {
   position: relative;
+  color: var(--ink);
   text-decoration: none;
 }
 
@@ -155,14 +146,8 @@ main {
   bottom: -0.5rem;
   left: 0;
   height: 2px;
-  background: var(--coral);
+  background: var(--accent-rule);
   content: "";
-}
-
-.site-nav a:last-child {
-  padding: 0.55rem 0.85rem;
-  border: 1px solid var(--ink);
-  border-radius: 100vmax;
 }
 
 .menu-button {

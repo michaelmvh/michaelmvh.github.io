@@ -5,7 +5,6 @@
 .tools-intro h1 {
   max-width: none;
   margin-bottom: var(--space-s);
-  font-size: var(--step-3);
 }
 
 .tools-intro > p:last-child {
@@ -41,9 +40,9 @@
   margin-bottom: 0.2rem;
   font-size: var(--step-1);
   line-height: 1.2;
+  font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: var(--coral);
-  text-decoration-thickness: 0.08em;
+  text-decoration-thickness: 0.06em;
   text-underline-offset: 0.18em;
 }
 
@@ -53,11 +52,7 @@
 }
 
 .qr-tool {
-  padding: var(--space-l);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
   margin-bottom: var(--space-xl);
-  background: var(--white);
 }
 
 .qr-workspace {
@@ -83,9 +78,9 @@
   min-height: 10rem;
   padding: var(--space-s);
   border: 1px solid var(--ink-soft);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
   margin-bottom: var(--space-s);
-  background: var(--paper);
+  background: var(--page);
   color: var(--ink);
   font: inherit;
   resize: vertical;
@@ -112,7 +107,7 @@
   min-height: 16rem;
   padding: var(--space-s);
   border: 1px dashed var(--line);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
   background: #fff;
   color: #333;
   place-items: center;
@@ -143,10 +138,6 @@
 }
 
 @media (max-width: 800px) {
-  .qr-tool {
-    padding: var(--space-m);
-  }
-
   .qr-workspace {
     grid-template-columns: 1fr;
   }
