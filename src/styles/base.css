@@ -21,8 +21,6 @@ body::before {
   position: fixed;
   z-index: -1;
   inset: 0;
-  background-image: radial-gradient(rgb(156 54 43 / 7%) 0.6px, transparent 0.6px);
-  background-size: 7px 7px;
   content: "";
   pointer-events: none;
 }

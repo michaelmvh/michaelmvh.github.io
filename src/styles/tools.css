@@ -20,34 +20,31 @@
 }
 
 .tools-grid {
-  display: grid;
-  gap: var(--space-m);
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 24rem));
+  max-width: var(--reading);
   padding: 0;
+  border-top: 1px solid var(--line);
   margin-block: 0 var(--space-l);
   list-style: none;
 }
 
+.tools-grid li {
+  border-bottom: 1px solid var(--line);
+}
+
 .tool-card {
   display: block;
-  height: 100%;
-  padding: var(--space-m);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
-  background: var(--white);
+  padding-block: var(--space-s);
   text-decoration: none;
 }
 
-.tool-card:hover {
-  border-color: var(--moss);
-}
-
 .tool-card h2 {
-  font-size: var(--step-2);
-}
-
-.tool-card h2 span {
-  color: var(--moss);
+  margin-bottom: 0.2rem;
+  font-size: var(--step-1);
+  line-height: 1.2;
+  text-decoration: underline;
+  text-decoration-color: var(--coral);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
 }
 
 .tool-card p {

@@ -66,6 +66,7 @@ html[data-site-theme="scifi"] .portrait {
 }
 
 html[data-site-theme="scifi"] .portrait-accent {
+  display: block;
   inset: -1.4rem;
   border-color: #f19a71;
   border-radius: 50%;

@@ -19,7 +19,7 @@ export function renderTools(copy: ToolsPageCopy, tools: Tool[]): string {
     .map(
       (tool) => `<li>
       <a class="tool-card" href="/tools/${escapeHtml(tool.slug)}/" aria-labelledby="tool-${escapeHtml(tool.slug)}">
-        <h2 id="tool-${escapeHtml(tool.slug)}">${escapeHtml(tool.name)} <span aria-hidden="true">&rarr;</span></h2>
+        <h2 id="tool-${escapeHtml(tool.slug)}">${escapeHtml(tool.name)}</h2>
         <p>${escapeHtml(tool.description)}</p>
       </a>
     </li>`,
@@ -43,7 +43,7 @@ export function renderQrCode(copy: QrCodePageCopy, backLabel: string): string {
         <textarea id="qr-input" rows="6" placeholder="${escapeHtml(copy.placeholder)}"
           aria-describedby="qr-hint qr-status" spellcheck="false" autocomplete="off"
           autocapitalize="off" disabled></textarea>
-        <button class="button" id="qr-clear" type="button" disabled>${escapeHtml(copy.clearLabel)}</button>
+        <button class="button button-quiet" id="qr-clear" type="button" disabled>${escapeHtml(copy.clearLabel)}</button>
         <p id="qr-status" role="status" aria-live="polite" aria-atomic="true">${escapeHtml(copy.noScriptMessage)}</p>
       </div>
       <div class="qr-result">
@@ -52,7 +52,7 @@ export function renderQrCode(copy: QrCodePageCopy, backLabel: string): string {
         </div>
         <div id="qr-downloads" class="qr-downloads" hidden>
           <a class="button" id="qr-png">${escapeHtml(copy.pngLabel)}</a>
-          <a class="button" id="qr-svg">${escapeHtml(copy.svgLabel)}</a>
+          <a class="button button-quiet" id="qr-svg">${escapeHtml(copy.svgLabel)}</a>
         </div>
         <p class="qr-hint">${escapeHtml(copy.downloadHint)}</p>
       </div>
