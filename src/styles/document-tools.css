@@ -1,9 +1,5 @@
 .document-tool {
-  padding: var(--space-m);
-  border: 1px solid var(--line);
-  border-radius: 1rem;
   margin-bottom: var(--space-l);
-  background: var(--white);
 }
 
 .document-tool fieldset {
@@ -30,8 +26,8 @@
   width: 100%;
   padding: var(--space-s);
   border: 1px solid var(--ink-soft);
-  border-radius: 0.5rem;
-  background: var(--paper);
+  border-radius: var(--radius);
+  background: var(--page);
   color: var(--ink);
   font:
     1rem / 1.5 ui-monospace,
@@ -61,7 +57,7 @@
 
 .document-option input {
   flex-shrink: 0;
-  accent-color: var(--moss-dark);
+  accent-color: var(--accent-strong);
 }
 
 .document-actions {
@@ -92,7 +88,7 @@
 .diff-lines {
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 0.5rem;
+  border-radius: var(--radius);
   margin: 0;
   overflow: hidden;
   list-style: none;
@@ -106,7 +102,7 @@
   display: grid;
   padding: 0.15rem var(--space-xs);
   grid-template-columns: 1.5rem minmax(0, 1fr);
-  background: var(--paper);
+  background: var(--page);
   color: var(--ink);
   font:
     0.9rem / 1.6 ui-monospace,

@@ -54,9 +54,9 @@ body[data-page="tool-mermaid"] main {
 .mermaid-workspace {
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 0.75rem;
+  border-radius: var(--radius);
   margin-block: var(--space-s);
-  background: var(--paper);
+  background: var(--page);
 }
 
 .mermaid-toolbar {
@@ -116,7 +116,7 @@ body[data-page="tool-mermaid"] main {
   height: max(32rem, calc(100dvh - 18rem));
   border: 0;
   border-top: 1px solid var(--line);
-  background: var(--paper);
+  background: var(--page);
 }
 
 .mermaid-workspace:fullscreen {

@@ -71,6 +71,11 @@ body[data-page="style-biotech-blueprint"] {
   color: #eafafb;
 }
 
+/* Links take the page's pale ink here; the default link blue is unreadable on the teal ground. */
+body[data-page="style-biotech-blueprint"] a {
+  color: inherit;
+}
+
 body[data-page="style-biotech-blueprint"]::before {
   background-image:
     linear-gradient(rgb(224 249 251 / 13%) 1px, transparent 1px),

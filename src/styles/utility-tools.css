@@ -16,8 +16,8 @@
   min-width: 0;
   padding: 0.5rem;
   border: 1px solid var(--ink-soft);
-  border-radius: 0.4rem;
-  background: var(--paper);
+  border-radius: var(--radius);
+  background: var(--page);
   color: var(--ink);
   font: inherit;
 }
@@ -71,12 +71,12 @@
 .url-parameter-select input {
   width: 1.1rem;
   height: 1.1rem;
-  accent-color: var(--moss-dark);
+  accent-color: var(--accent-strong);
 }
 
 .url-tracking {
   grid-column: 2 / -1;
-  color: var(--moss-dark);
+  color: var(--accent-strong);
   font-size: var(--step--1);
 }
 

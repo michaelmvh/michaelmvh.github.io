@@ -1,13 +1,12 @@
 html[data-site-theme="scifi"] {
   --ink: #fff4d1;
   --ink-soft: #ffd09b;
-  --paper: #11183c;
-  --paper-deep: #252756;
-  --white: #1b2250;
-  --moss: #ffad82;
-  --moss-dark: #ffd09b;
-  --coral: #ffd09b;
-  --gold: #54295c;
+  --page: #11183c;
+  --surface-muted: #252756;
+  --surface: #1b2250;
+  --accent: #ffad82;
+  --accent-strong: #ffd09b;
+  --accent-rule: #ffd09b;
   --line: rgb(255 244 209 / 38%);
   color-scheme: dark;
 }
@@ -74,6 +73,7 @@ html[data-site-theme="scifi"] .portrait-accent {
 }
 
 html[data-site-theme="scifi"] .personal-note {
+  padding: var(--space-m);
   border: 1px solid #f19a71;
   background: linear-gradient(145deg, #322057, #71305e);
   box-shadow: 0 0 2.5rem rgb(255 139 99 / 18%);
@@ -81,11 +81,6 @@ html[data-site-theme="scifi"] .personal-note {
 
 html[data-site-theme="scifi"] .personal-note .eyebrow {
   color: #ffd09b;
-}
-
-html[data-site-theme="scifi"] .card {
-  border-color: var(--line);
-  box-shadow: 0 0.8rem 2rem rgb(2 4 18 / 22%);
 }
 
 html[data-site-theme="scifi"] .theme-reset {

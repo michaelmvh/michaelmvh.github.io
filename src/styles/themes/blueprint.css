@@ -1,13 +1,12 @@
 html[data-site-theme="blueprint"] {
   --ink: #eafafb;
   --ink-soft: #e0f9fa;
-  --paper: #087a94;
-  --paper-deep: #086b81;
-  --white: #096d83;
-  --moss: #fff;
-  --moss-dark: #eafafb;
-  --coral: #e0f9fa;
-  --gold: #09677c;
+  --page: #087a94;
+  --surface-muted: #086b81;
+  --surface: #096d83;
+  --accent: #fff;
+  --accent-strong: #eafafb;
+  --accent-rule: #e0f9fa;
   --line: rgb(224 249 251 / 55%);
   color-scheme: dark;
 }
@@ -71,6 +70,7 @@ html[data-site-theme="blueprint"] .portrait-accent {
 }
 
 html[data-site-theme="blueprint"] .personal-note {
+  padding: var(--space-m);
   border: 1px solid var(--line);
 }
 
